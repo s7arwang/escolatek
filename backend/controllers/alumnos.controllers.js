@@ -3,7 +3,7 @@ import { TablaAlumnos } from "../models/alumnos.model.js";
 TablaAlumnos.create({
     nombre: "Panfilo",
     calificacion: 5,
-    Materia: "Matematicas",
+    Materia: "Matematicas"
 
 })
 

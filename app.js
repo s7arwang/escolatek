@@ -10,11 +10,11 @@ mongoose.connect(process.env.url_bd)
 
 .then(() => console.log("Funciono la base de datos ")
 )
-.catch((error) => console.log("no funciona la papa"))
+.catch((error) => console.log("No funciona la base de datos"))
 
 const app = express();
 app.use (cors());
 
-app.listen(4000, () => console.log("Funciona el servidor "))
+app.listen(4000, () => console.log("Funciona correctamente el servidor "))
 
 test();
